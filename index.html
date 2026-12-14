@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Christmas Gift From Wendy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SCREEN 1: CHRISTMAS ENTRANCE -->
+    <section class="screen active" id="home">
+
+        <div class="gold-dust"></div>
+
+        <div class="hero-content">
+            <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+            <div class="christmas-star">✦</div>
+
+            <h1>Merry Christmas</h1>
+
+            <p class="hero-subtitle">
+                Some gifts come wrapped in ribbons.
+                Others come wrapped in love.
+            </p>
+
+            <button class="gold-button" onclick="showScreen('letter')">
+                Discover your gift <span>✧</span>
+            </button>
+
+            <p class="bottom-note">Made with warmth, thought and love.</p>
+        </div>
+    </section>
+
+
+    <!-- SCREEN 2: THE HANDWRITTEN LETTER -->
+    <section class="screen" id="letter">
+
+        <div class="letter-heading">
+            <p class="eyebrow">A LETTER FROM THE HEART</p>
+            <h2>Just for you...</h2>
+            <p>Take a moment. This is something I wanted you to read.</p>
+        </div>
+
+        <div class="paper" id="paper">
+
+            <div class="paper-decoration">✧</div>
+
+            <p class="letter-date">Christmas Day, 2026</p>
+
+            <h3>Hey, you! Yes, you! 🎄</h3>
+
+            <div class="letter-writing" id="letterWriting">
+
+                <p data-write>
+First of all, MERRY CHRISTMASSSSS! 🥳🎅🏽
+                </p>
+
+                <p data-write>
+Okay, before you go back to enjoying your Christmas, eating your chicken, fighting for the biggest piece of meat or pretending you aren't going for another round of food, I need you to give me a little moment. 😂
+                </p>
+
+                <p data-write>
+I have something to tell you. And no, it's not a forwarded Christmas message. I actually put some thought, time, creativity and a little bit of my coding skills into making this for you. ❤️
+                </p>
+
+                <p data-write>
+But seriously... I'm genuinely glad you're here.
+                </p>
+
+                <p data-write>
+You know, sometimes we don't realise how beautiful it is to have certain people exist in our little world. People who, in one way or another, become part of our stories. People whose presence, conversations, kindness, laughter or even random moments make life a little more interesting.
+                </p>
+
+                <p data-write>
+And you're one of those people I want to appreciate today.
+                </p>
+
+                <p data-write>
+I may not say it every day, but I appreciate you. Truly. Thank you for being a person with a story, a personality, dreams, little quirks and a life that is uniquely yours.
+                </p>
+
+                <p data-write>
+You deserve kindness on your ordinary days, encouragement on your difficult ones, laughter on your quiet ones and genuine people who celebrate you without needing a special occasion.
+                </p>
+
+                <p data-write>
+May your laughter be loud, your joy be genuine and your blessings be so beautiful that you struggle to find the right words to express your gratitude.
+                </p>
+
+                <p data-write>
+May opportunities locate you. May your efforts produce beautiful results. May you meet people whose presence feels like a blessing, and may you never lose the beautiful parts of yourself while navigating life.
+                </p>
+
+                <p data-write>
+I hope you eat something delicious today. I hope you take beautiful pictures, receive thoughtful gifts, laugh until your stomach hurts and create memories worth keeping.
+                </p>
+
+                <p data-write>
+And if your Christmas isn't looking exactly like the picture you imagined, please remember that you are still worthy of happiness. There is still so much beauty ahead of you.
+                </p>
+
+                <p data-write>
+Never underestimate the goodness you carry. Never think your presence is insignificant. And never forget that somewhere in this big, busy world, there are people who are genuinely glad they got to know you.
+                </p>
+
+                <p data-write>
+Today, I simply wanted to be one of the people who reminded you.
+                </p>
+
+                <p data-write>
+Thank you for being part of my world. Thank you for making this life a little more interesting in your own way.
+                </p>
+
+                <p data-write>
+Merry Christmas once again! May this season be beautiful, may the coming year be kind, and may life give you countless reasons to say, "God has been good to me!"
+                </p>
+
+                <p class="signature" data-write>
+From your dearest, dear Wendy. ❤️
+                </p>
+
+            </div>
+
+            <!-- THE FEATHER QUILL -->
+            <div class="quill" id="quill">
+
+                <svg viewBox="0 0 120 180" xmlns="http://www.w3.org/2000/svg">
+
+                    <defs>
+                        <linearGradient id="featherGold" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#fff0bd"/>
+                            <stop offset="45%" stop-color="#c79a42"/>
+                            <stop offset="100%" stop-color="#806025"/>
+                        </linearGradient>
+                    </defs>
+
+                    <path d="M20 145 C-5 90 20 15 105 5 C100 75 65 125 20 145Z"
+                          fill="url(#featherGold)"/>
+
+                    <path d="M20 145 C45 100 68 45 105 5"
+                          stroke="#735221"
+                          stroke-width="2"
+                          fill="none"/>
+
+                    <path d="M35 112 L17 90 M45 95 L20 72 M57 76 L35 51 M69 58 L52 31 M81 40 L72 18"
+                          stroke="#f7e5b2"
+                          stroke-width="2"
+                          fill="none"/>
+
+                    <path d="M20 145 L12 168 L28 153"
+                          fill="#b68a3c"/>
+
+                    <path d="M12 168 L28 153"
+                          stroke="#513a1a"
+                          stroke-width="2"/>
+
+                </svg>
+
+            </div>
+
+            <div class="wax-seal" id="waxSeal">W</div>
+
+        </div>
+
+        <div class="letter-controls" id="letterControls">
+            <p class="writing-status" id="writingStatus">
+                A little note is being written for you...
+            </p>
+            <button class="gold-button" id="skipWriting">
+                Skip writing
+            </button>
+        </div>
+
+        <div class="wait-area" id="waitArea">
+            <p>Oh, wait... I almost forgot something.</p>
+
+            <button class="gold-button" onclick="showScreen('gift')">
+                WAIT! ONE LAST THING... ✨
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 3: THE GIFT BOX -->
+    <section class="screen" id="gift">
+
+        <div class="gift-content">
+
+            <p class="eyebrow">A LITTLE MORE CHRISTMAS MAGIC</p>
+
+            <h2>Something else awaits...</h2>
+
+            <p>Because one gift simply wasn't enough.</p>
+
+            <div class="gift-box" id="giftBox" onclick="openGiftBox()">
+
+                <div class="gift-lid"></div>
+                <div class="gift-ribbon"></div>
+                <div class="gift-bow">🎀</div>
+
+                <div class="gift-body">
+                    <span>✦</span>
+                </div>
+
+            </div>
+
+            <p class="gift-instruction" id="giftInstruction">
+                Tap the gift to unwrap your surprises.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 4: FOUR DIGITAL GIFTS -->
+    <section class="screen" id="surprises">
+
+        <div class="surprise-content">
+
+            <p class="eyebrow">CAREFULLY WRAPPED FOR YOU</p>
+
+            <div class="gift-counter" id="giftCounter">GIFT 01 OF 04</div>
+
+            <div class="surprise-icon" id="surpriseIcon">✦</div>
+
+            <h2 id="surpriseTitle">A Little Reminder</h2>
+
+            <p class="surprise-message" id="surpriseMessage">
+                You are more appreciated than you probably realise.
+                Never let the noise of life make you forget that.
+            </p>
+
+            <button class="gold-button" id="nextGift">
+                Open the next surprise →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 5: SECRET CHRISTMAS WISH -->
+    <section class="screen" id="secret">
+
+        <div class="secret-content">
+
+            <p class="eyebrow">JUST ONE MORE LITTLE THING</p>
+
+            <div class="secret-star" id="secretStar">✦</div>
+
+            <h2>A wish, just for you.</h2>
+
+            <p class="secret-instruction">
+                There's one final wish waiting for you.
+                Tap the little star.
+            </p>
+
+            <button class="star-button" onclick="revealWish()">
+                ✦
+            </button>
+
+            <div class="hidden-wish" id="hiddenWish">
+
+                <h3>My Christmas wish for you ❤️</h3>
+
+                <p>
+                    May life be gentle with you. May your heart find
+                    reasons to smile, may your prayers find answers,
+                    and may you experience beautiful things you never
+                    thought possible.
+
+                    Never forget that you are someone worth celebrating.
+                    Not just at Christmas, but on ordinary Tuesdays,
+                    random afternoons and every little day in between.
+
+                    The world is a little more interesting with you in it.
+                </p>
+
+                <p class="final-signature">
+                    With love, your dearest, dear Wendy. ❤️
+                </p>
+
+                <h3>MERRY CHRISTMAS! 🎄</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+<audio id="backgroundMusic" loop>
+    <source src="audio/andriig-christmas-christmas-music-633099.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>
